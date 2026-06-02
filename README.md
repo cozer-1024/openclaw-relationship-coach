@@ -1,7 +1,43 @@
-# Relationship Coach - 恋爱关系助手
+# ❤️ Relationship Coach - 恋爱关系教练
 
+> **为 OpenClaw / Claude Code 打造的恋爱关系 Skill**  
 > 整合 146 集课程精华（梁叔&谷医生、陶子老师、静姐、许诺团队等）  
 > 核心理念：**真诚是基石，技巧是辅助，吸引是本质**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![OpenClaw Skill](https://img.shields.io/badge/OpenClaw-Skill-purple)](#)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/cozer-1024/openclaw-relationship-coach/pulls)
+
+---
+
+## 📦 安装
+
+### 方式一：OpenClaw（推荐）
+
+```bash
+# 克隆到 skills 目录
+git clone https://github.com/cozer-1024/openclaw-relationship-coach.git \
+  ~/.openclaw/skills/relationship-coach
+
+# 重启 OpenClaw
+# openclaw gateway restart
+```
+
+> 或复制到 `workspace/skills/` 目录，OpenClaw 会自动加载。
+
+### 方式二：Claude Code
+
+```bash
+# 克隆到 Claude Code skills 目录
+git clone https://github.com/cozer-1024/openclaw-relationship-coach.git \
+  ~/.claude/skills/relationship-coach
+```
+
+### 方式三：手动安装
+
+1. 下载或克隆本仓库
+2. 将 `relationship-coach/` 文件夹放入你的 AI 工具 skills 目录
+3. 确保 `SKILL.md` 可被 AI 读取
 
 ---
 
@@ -23,11 +59,40 @@
 第 6 步：实战练习 + 查阅具体问题
 ```
 
+### 触发方式
+
+安装后在 AI 对话框中直接描述你的场景，Skill 会自动判断并调用对应知识：
+
+| 你说 | 它做什么 |
+|------|----------|
+| "她回复冷淡怎么办？" | 读取聊天技巧 → 判断好感度 → 给话术 |
+| "她是什么类型？" | 读取女性分类 → 分析性格 → 给应对策略 |
+| "怎么约她出来？" | 读取约会流程 → 给邀约时机和话术 |
+| "怎么推进关系？" | 读取关系推进 → 给暧昧升温建议 |
+| "异地恋怎么维持？" | 读取长期关系 → 给相处策略 |
+
 ---
 
-## 📚 文件导航
+## 📚 文件结构
 
-### 按使用场景分类
+```
+relationship-coach/
+├── README.md                        ← 导航入口
+├── SKILL.md                         ← 技能主文件（AI 触发逻辑）
+├── LICENSE                          ← MIT 开源许可
+└── references/
+    ├── chat-techniques.md           ← 聊天核心技巧
+    ├── personality-types.md         ← 女性人格类型（六大 + 八型）
+    ├── dating-flows.md              ← 约会流程与关系阶段
+    ├── intimate-relationships.md    ← 亲密关系指导
+    └── relationship-truths.md       ← 恋爱真相与自我提升
+```
+
+---
+
+## 📖 内容导航
+
+### 按场景查
 
 | 场景 | 推荐文件 | 核心内容 |
 |------|----------|----------|
@@ -37,11 +102,11 @@
 | **关系推进** | `references/intimate-relationships.md` | 暧昧升温、确定关系 |
 | **长期关系** | `references/relationship-truths.md` | 恋爱真相、自我提升 |
 
-### 按学习深度分类
+### 按难度学
 
 | 层级 | 文件 | 适合人群 |
 |------|------|----------|
-| **入门** | `README.md`（导航入口） | 所有人（必读） |
+| **入门** | `README.md`（导航入口） | 所有人 |
 | **基础** | `references/chat-techniques.md` §心法~情绪共鸣 | 新手 |
 | **进阶** | `references/chat-techniques.md` §推拉~技巧补充 | 有一定经验 |
 | **高级** | `references/dating-flows.md` | 需要约会指导 |
@@ -51,14 +116,17 @@
 ## 🎯 核心心法（必读）
 
 ### 聊天本质
+
 > "聊天聊的是情绪，不是信息交换"
 
 ### 吸引公式
+
 ```
 吸引 = 价值 + 需求 + 情绪
 ```
 
 ### 关系四阶段
+
 | 阶段 | 目标 | 聊天尺度 |
 |------|------|----------|
 | 初期认识 | 消除陌生感 | 浅层话题 |
@@ -67,15 +135,14 @@
 | 维护关系 | 长期巩固 | 不限 |
 
 ### 万能回复四步法
+
 ```
 明确当下关系 → 读懂对方意图 → 认清回复方向 → 斟酌回复措辞
 ```
 
 ---
 
-## 🔍 快速查询索引
-
-### 常见问题速查
+## 🔍 常见问题速查
 
 | 问题 | 查看位置 |
 |------|----------|
@@ -87,30 +154,6 @@
 | "怎么推进关系？" | `dating-flows.md` → 关系四阶段 |
 | "怎么聊天不冷场？" | `chat-techniques.md` → 1. 延展话题万能框架 |
 | "什么是推拉技巧？" | `chat-techniques.md` → 1. 情绪推拉技巧 |
-
-### 金句速查
-
-> "聊天聊的是情绪，不是信息交换"  
-> "吸引 = 价值 + 需求 + 情绪"  
-> "交浅不言深"  
-> "女人不喜欢被讨好，她喜欢被挑战"  
-> "越淡定，越容易让我觉得'你很有魅力'"
-
----
-
-## 📖 完整文件结构
-
-```
-relationship-coach/
-├── README.md                 - 本文件（导航入口）
-├── SKILL.md                  - 技能主文件（触发逻辑）
-└── references/
-    ├── chat-techniques.md    - 聊天核心技巧
-    ├── personality-types.md  - 女性人格类型（六大 + 八型）
-    ├── dating-flows.md       - 约会流程与关系阶段
-    ├── intimate-relationships.md - 亲密关系指导
-    └── relationship-truths.md    - 恋爱真相与自我提升
-```
 
 ---
 
@@ -127,13 +170,20 @@ relationship-coach/
 
 ---
 
-## 🔄 更新记录
+## 🤝 贡献
 
-| 日期 | 更新内容 |
-|------|----------|
-| 2026-05-22 | 整合 146 集课程，重构文件结构，添加导航 |
-| 2026-06-04 | SKILL.md 追加固定应答要求防多轮退化，精简冗余描述 |
+欢迎提交 Issues 和 Pull Requests！
+
+如果有更好的话术、技巧或场景分析，可以直接改 `references/` 下的文件。请保持内容结构统一。
 
 ---
 
-**开始学习 → 从 [核心心法](#-核心心法必读) 开始，或查阅 [快速查询索引](#-快速查询索引)**
+## 📄 许可
+
+MIT License — 欢迎自由使用、修改、分发。
+
+---
+
+## ⭐ 支持
+
+如果对你有帮助，点个 Star 支持一下 🔥
